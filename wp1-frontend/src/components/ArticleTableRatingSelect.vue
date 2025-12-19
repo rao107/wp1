@@ -188,7 +188,7 @@ export default {
 
       this.$emit('rating-select', { quality, importance });
     },
-	onRandomClick: async function () {
+	  onRandomClick: async function () {
       const url = new URL(
         `${import.meta.env.VITE_API_URL}/projects/${this.projectId}/articles/random`
       );

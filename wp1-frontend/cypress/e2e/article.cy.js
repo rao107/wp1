@@ -63,9 +63,9 @@ describe('the article page', () => {
   });
 
   describe('Select Quality/Importance', () => {
-    it('displays articles with selected quality and importance', () => {
-      let articleLinks = [];
+    let articleLinks = [];
 
+    it('displays articles with selected quality and importance', () => {
       cy.visit('/#/project/Alien/articles');
       cy.intercept(
         'v1/projects/Alien/articles?importance=Top-Class&quality=B-Class'
